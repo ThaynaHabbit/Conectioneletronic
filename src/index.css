@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+    --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #ffffff;
+    color: #1e1b24;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
+
+.hero-aura {
+  background:
+    radial-gradient(36% 48% at 34% 16%, rgba(244, 114, 182, 0.22) 0%, rgba(244, 114, 182, 0) 75%),
+    radial-gradient(34% 48% at 50% 14%, rgba(168, 85, 247, 0.16) 0%, rgba(168, 85, 247, 0) 75%),
+    radial-gradient(36% 48% at 66% 16%, rgba(163, 230, 53, 0.22) 0%, rgba(163, 230, 53, 0) 75%),
+    linear-gradient(180deg, #fcfaff 0%, #ffffff 68%);
+}
+
+.eletronic-word {
+  color: #7c3aed;
+  text-shadow: 3px 4px 0px rgba(34, 211, 238, 0.45);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes disco-sway {
+  0%,
+  100% {
+    transform: rotate(-1.6deg);
+  }
+  50% {
+    transform: rotate(1.6deg);
+  }
+}
+
+.disco-sway {
+  transform-origin: top center;
+  animation: disco-sway 6.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .disco-sway {
+    animation: none;
+  }
+}

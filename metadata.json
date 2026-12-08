@@ -1,0 +1,6 @@
+{
+  "name": "Conexão Eletronic Girls",
+  "description": "Diretório do grupo Conexão Eletronic Girls para encontrar e falar direto com profissionais e empreendedoras da comunidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
